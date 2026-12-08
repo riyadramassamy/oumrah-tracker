@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:56+00:00",
+ "updated": "2026-12-08T12:47+00:00",
  "demo": false,
  "currency": "EUR",
  "pax": {
@@ -24,7 +24,7 @@
    "label": "Maurice · Direct",
    "top": [
     {
-     "total": 3286,
+     "total": 3325,
      "depart": "2027-01-01",
      "month": "2027-01",
      "kind": "indicatif",
@@ -50,11 +50,11 @@
       {
        "from": "JED",
        "to": "MRU",
-       "date": "2027-01-12",
-       "price": 343,
+       "date": "2027-01-19",
+       "price": 357,
        "airline": "6E",
        "transfers": 1,
-       "link": "https://www.aviasales.com/search/JED1201MRU1?t=6E17997270001799829000001640JEDBLRMRU_0c8f633414a9b0838133f4a66285cba5_30637&search_date=01122026&expected_price_uuid=01a23061-6e7c-8030-281e-dcf76d02534c&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH0%7CR0%7CTBC1&itinerary_key=cJsixn9GsgbibFW4QmmKqQ&expected_price_source=share&expected_price_currency=eur&expected_price=343"
+       "link": "https://www.aviasales.com/search/JED1901MRU1?t=6E18003318001800433800001640JEDBLRMRU_1c08546280bc1fdb2d3e81f3bea792f2_32146&search_date=01122026&expected_price_uuid=01a231e6-58c7-8030-e2e2-98e67375c5e8&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH0%7CR0%7CTBC1&itinerary_key=cJsixn9GsgbibFW4QmmKqQ&expected_price_source=share&expected_price_currency=eur&expected_price=357"
       },
       {
        "from": "MRU",
@@ -68,7 +68,7 @@
      ]
     },
     {
-     "total": 3517,
+     "total": 3520,
      "depart": "2027-03-01",
      "month": "2027-03",
      "kind": "indicatif",
@@ -86,10 +86,10 @@
        "from": "MRU",
        "to": "JED",
        "date": "2027-03-19",
-       "price": 330,
+       "price": 331,
        "airline": "EK",
        "transfers": 1,
-       "link": "https://www.aviasales.com/search/MRU1903JED1?t=MK18054735001805509800000665MRUDXBJED_a053a82a304283fc2830e039edbd5c7c_29635&search_date=04122026&expected_price_uuid=01a2420e-2c24-8031-62a1-ff3a409e1505&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH0%7CR0%7CTBC1&itinerary_key=KEAoonVTho8Us3WiStAuRQ&expected_price_source=share&expected_price_currency=eur&expected_price=330"
+       "link": "https://www.aviasales.com/search/MRU1903JED1?t=MK18054735001805509800000665MRUDXBJED_a053a82a304283fc2830e039edbd5c7c_29920&search_date=07122026&expected_price_uuid=01a2502f-a49e-8030-2e20-4744e1f6b521&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH0%7CR0%7CTBC1&itinerary_key=KEAoonVTho8Us3WiStAuRQ&expected_price_source=share&expected_price_currency=eur&expected_price=331"
       },
       {
        "from": "JED",
@@ -112,7 +112,7 @@
      ]
     },
     {
-     "total": 4067,
+     "total": 4042,
      "depart": "2027-02-01",
      "month": "2027-02",
      "kind": "indicatif",
@@ -129,8 +129,8 @@
       {
        "from": "MRU",
        "to": "JED",
-       "date": "2026-12-18",
-       "price": 629,
+       "date": "2027-01-31",
+       "price": 620,
        "airline": "EK",
        "transfers": 1,
        "link": ""
@@ -156,7 +156,7 @@
      ]
     },
     {
-     "total": 4909,
+     "total": 4092,
      "depart": "2027-04-01",
      "month": "2027-04",
      "kind": "indicatif",
@@ -173,11 +173,11 @@
       {
        "from": "MRU",
        "to": "JED",
-       "date": "2026-12-18",
-       "price": 629,
+       "date": "2027-04-02",
+       "price": 332,
        "airline": "EK",
        "transfers": 1,
-       "link": ""
+       "link": "https://www.aviasales.com/search/MRU0204JED1?t=MK18067026001806741900000715MRUDXBJED_8591efd8faa86f9ad72b5dd580dab4db_29936&search_date=08122026&expected_price_uuid=01a254ac-a0d7-8030-2859-0e921f414abf&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH0%7CR0%7CTBC1&itinerary_key=uYJcpKFoQywwvje9djHLfw&expected_price_source=share&expected_price_currency=eur&expected_price=332"
       },
       {
        "from": "JED",
@@ -200,7 +200,7 @@
      ]
     },
     {
-     "total": 4909,
+     "total": 4884,
      "depart": "2027-05-01",
      "month": "2027-05",
      "kind": "indicatif",
@@ -217,8 +217,8 @@
       {
        "from": "MRU",
        "to": "JED",
-       "date": "2026-12-18",
-       "price": 629,
+       "date": "2027-01-31",
+       "price": 620,
        "airline": "EK",
        "transfers": 1,
        "link": ""
@@ -244,7 +244,7 @@
      ]
     },
     {
-     "total": 4909,
+     "total": 4884,
      "depart": "2027-06-01",
      "month": "2027-06",
      "kind": "indicatif",
@@ -261,8 +261,8 @@
       {
        "from": "MRU",
        "to": "JED",
-       "date": "2026-12-18",
-       "price": 629,
+       "date": "2027-01-31",
+       "price": 620,
        "airline": "EK",
        "transfers": 1,
        "link": ""
@@ -288,7 +288,7 @@
      ]
     },
     {
-     "total": 4909,
+     "total": 4884,
      "depart": "2027-07-01",
      "month": "2027-07",
      "kind": "indicatif",
@@ -305,8 +305,8 @@
       {
        "from": "MRU",
        "to": "JED",
-       "date": "2026-12-18",
-       "price": 629,
+       "date": "2027-01-31",
+       "price": 620,
        "airline": "EK",
        "transfers": 1,
        "link": ""
@@ -332,7 +332,7 @@
      ]
     },
     {
-     "total": 4909,
+     "total": 4884,
      "depart": "2027-08-01",
      "month": "2027-08",
      "kind": "indicatif",
@@ -349,8 +349,8 @@
       {
        "from": "MRU",
        "to": "JED",
-       "date": "2026-12-18",
-       "price": 629,
+       "date": "2027-01-31",
+       "price": 620,
        "airline": "EK",
        "transfers": 1,
        "link": ""
@@ -381,7 +381,7 @@
    "label": "Maurice · Stopover AUH",
    "top": [
     {
-     "total": 3286,
+     "total": 3275,
      "depart": "2027-01-01",
      "month": "2027-01",
      "kind": "indicatif",
@@ -408,19 +408,19 @@
        "from": "JED",
        "to": "AUH",
        "date": "2027-01-09",
-       "price": 99,
+       "price": 97,
        "airline": "XY",
        "transfers": 0,
-       "link": "https://www.aviasales.com/search/JED0901AUH1?t=XY17994990001799512500000165JEDAUH_66b9fca8beaef8b49f653911a6edf379_8884&search_date=07122026&expected_price_uuid=01a24f35-ed78-8031-2257-f9fae130833a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qqLWO47d71RjusHaX5U7jQ&expected_price_source=share&expected_price_currency=eur&expected_price=99"
+       "link": "https://www.aviasales.com/search/JED0901AUH1?t=XY17994990001799512500000165JEDAUH_66b9fca8beaef8b49f653911a6edf379_8784&search_date=08122026&expected_price_uuid=01a254e9-c23a-8030-a742-a387a577af9d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qqLWO47d71RjusHaX5U7jQ&expected_price_source=share&expected_price_currency=eur&expected_price=97"
       },
       {
        "from": "AUH",
        "to": "MRU",
-       "date": "2027-01-26",
-       "price": 244,
+       "date": "2027-01-22",
+       "price": 242,
        "airline": "6E",
        "transfers": 1,
-       "link": "https://www.aviasales.com/search/AUH2601MRU1?t=6E18009243001801038600001905AUHBLRMRU_b5bd23fd9b7e19564fff2a70fb34ed79_22019&search_date=05122026&expected_price_uuid=01a245a8-686a-8030-e39c-b61f647b0a51&static_fare_key=TY%7CP0%7CH1%7CL1_1_30%7CCH0%7CR0%7CTBC1&itinerary_key=Nh2GuvRHe2DN6TlJKqnrdw&expected_price_source=share&expected_price_currency=eur&expected_price=244"
+       "link": "https://www.aviasales.com/search/AUH2201MRU1?t=6E18005787001800693000001905AUHBLRMRU_0639330ee8efa8128d875034e03c192d_21691&search_date=04122026&expected_price_uuid=01a24013-4c97-8030-e8e1-6b8eafffd599&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=Nh2GuvRHe2DN6TlJKqnrdw&expected_price_source=share&expected_price_currency=eur&expected_price=242"
       },
       {
        "from": "MRU",
@@ -434,7 +434,7 @@
      ]
     },
     {
-     "total": 3369,
+     "total": 3333,
      "depart": "2027-02-01",
      "month": "2027-02",
      "kind": "indicatif",
@@ -451,20 +451,20 @@
       {
        "from": "MRU",
        "to": "AUH",
-       "date": "2027-02-01",
-       "price": 271,
-       "airline": "HM",
-       "transfers": 1,
-       "link": "https://www.aviasales.com/search/MRU0102AUH1?t=HM18015009001801530300000490MRUSEZAUH_4b1a595a8c797e329e18850900492b19_24261&search_date=03122026&expected_price_uuid=01a23c54-3930-8031-2245-1f6b38b47fab&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=mIbLTi36_A2gryEias-7rw&expected_price_source=share&expected_price_currency=eur&expected_price=271"
+       "date": "2027-02-05",
+       "price": 257,
+       "airline": "AI",
+       "transfers": 2,
+       "link": "https://www.aviasales.com/search/MRU0502AUH1?t=AI18018180001801935300001955MRUBOMHYDAUH_6e7efcf7858635e8032c268a940906d0_23290&search_date=08122026&expected_price_uuid=01a254cf-adb7-8040-2c3b-541373cb3113&static_fare_key=TY%7CP0%7CH0%7CL1_1_25%7CCH1%7CR1%7CTBC1&itinerary_key=tPahnB3SdhRar5rjImfU1g&expected_price_source=share&expected_price_currency=eur&expected_price=257"
       },
       {
        "from": "AUH",
        "to": "JED",
        "date": "2027-02-07",
-       "price": 104,
+       "price": 105,
        "airline": "XY",
        "transfers": 0,
-       "link": "https://www.aviasales.com/search/AUH0702JED1?t=XY18020211001802029800000205AUHJED_ecc5016175ae3d9c820036e72f073199_9408&search_date=05122026&expected_price_uuid=01a24538-6984-8030-65e0-b933c6af3169&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cv1bS1p7nobRgUQmtyeClQ&expected_price_source=share&expected_price_currency=eur&expected_price=104"
+       "link": "https://www.aviasales.com/search/AUH0702JED1?t=XY18020211001802029800000205AUHJED_ecc5016175ae3d9c820036e72f073199_9491&search_date=08122026&expected_price_uuid=01a254b4-b4c5-8030-20c1-e2cc276bf192&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cv1bS1p7nobRgUQmtyeClQ&expected_price_source=share&expected_price_currency=eur&expected_price=105"
       },
       {
        "from": "JED",
@@ -540,7 +540,7 @@
      ]
     },
     {
-     "total": 4232,
+     "total": 4186,
      "depart": "2027-04-01",
      "month": "2027-04",
      "kind": "indicatif",
@@ -556,29 +556,29 @@
       },
       {
        "from": "MRU",
-       "to": "AUH",
-       "date": "2027-04-22",
-       "price": 264,
-       "airline": "HM",
-       "transfers": 1,
-       "link": "https://www.aviasales.com/search/MRU2204AUH1?t=HM18083991001808442300000720MRUSEZAUH_2e975f18be52ce0c2e300918cdb658b4_23655&search_date=06122026&expected_price_uuid=01a24b51-dede-8031-680e-2e58139edfd7&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH1%7CR0%7CTBC1&itinerary_key=zGrMWZS-P83KugyZMZJwFg&expected_price_source=share&expected_price_currency=eur&expected_price=264"
-      },
-      {
-       "from": "AUH",
        "to": "JED",
-       "date": "2027-04-22",
-       "price": 119,
-       "airline": "SV",
-       "transfers": 0,
-       "link": "https://www.aviasales.com/search/AUH2204JED1?t=SV18084111001808417700000170AUHJED_eb23192db0d1b627245fa26fe6a709d2_10691&search_date=04122026&expected_price_uuid=01a24166-cbdf-8030-2cba-88572e3880ec&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-aW81x8c-Ukn6qTriYWdlA&expected_price_source=share&expected_price_currency=eur&expected_price=119"
+       "date": "2027-04-02",
+       "price": 332,
+       "airline": "EK",
+       "transfers": 1,
+       "link": "https://www.aviasales.com/search/MRU0204JED1?t=MK18067026001806741900000715MRUDXBJED_8591efd8faa86f9ad72b5dd580dab4db_29936&search_date=08122026&expected_price_uuid=01a254ac-a0d7-8030-2859-0e921f414abf&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH0%7CR0%7CTBC1&itinerary_key=uYJcpKFoQywwvje9djHLfw&expected_price_source=share&expected_price_currency=eur&expected_price=332"
       },
       {
        "from": "JED",
+       "to": "AUH",
+       "date": "2027-01-01",
+       "price": 213,
+       "airline": "XY",
+       "transfers": 0,
+       "link": ""
+      },
+      {
+       "from": "AUH",
        "to": "MRU",
-       "date": "2027-03-25",
-       "price": 653,
-       "airline": "AI",
-       "transfers": 1,
+       "date": "2027-01-18",
+       "price": 474,
+       "airline": "6E",
+       "transfers": 2,
        "link": ""
       },
       {
@@ -593,7 +593,7 @@
      ]
     },
     {
-     "total": 4661,
+     "total": 4636,
      "depart": "2027-06-01",
      "month": "2027-06",
      "kind": "indicatif",
@@ -610,8 +610,8 @@
       {
        "from": "MRU",
        "to": "JED",
-       "date": "2026-12-18",
-       "price": 629,
+       "date": "2027-01-31",
+       "price": 620,
        "airline": "EK",
        "transfers": 1,
        "link": ""
@@ -646,59 +646,6 @@
      ]
     },
     {
-     "total": 4876,
-     "depart": "2027-09-01",
-     "month": "2027-09",
-     "kind": "indicatif",
-     "legs": [
-      {
-       "from": "RUN",
-       "to": "MRU",
-       "date": "2027-02-28",
-       "price": 226,
-       "airline": "MK",
-       "transfers": 0,
-       "link": ""
-      },
-      {
-       "from": "MRU",
-       "to": "JED",
-       "date": "2026-12-18",
-       "price": 629,
-       "airline": "EK",
-       "transfers": 1,
-       "link": ""
-      },
-      {
-       "from": "JED",
-       "to": "AUH",
-       "date": "2027-09-04",
-       "price": 167,
-       "airline": "QR",
-       "transfers": 1,
-       "link": "https://www.aviasales.com/search/JED0409AUH1?t=QR18200772001820096100000255JEDDOHAUH_ee25d60f6060f5977669f6c1faa43e24_14947&search_date=30112026&expected_price_uuid=01a22dee-645b-8031-24f6-a015f94a985c&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=TsKoRcPm6g0Mid-woQriTA&expected_price_source=share&expected_price_currency=eur&expected_price=167"
-      },
-      {
-       "from": "AUH",
-       "to": "MRU",
-       "date": "2027-01-18",
-       "price": 474,
-       "airline": "6E",
-       "transfers": 2,
-       "link": ""
-      },
-      {
-       "from": "MRU",
-       "to": "RUN",
-       "date": "2026-12-24",
-       "price": 277,
-       "airline": "MK",
-       "transfers": 0,
-       "link": ""
-      }
-     ]
-    },
-    {
      "total": 4978,
      "depart": "2027-05-01",
      "month": "2027-05",
@@ -716,8 +663,8 @@
       {
        "from": "MRU",
        "to": "JED",
-       "date": "2026-12-18",
-       "price": 629,
+       "date": "2027-01-31",
+       "price": 620,
        "airline": "EK",
        "transfers": 1,
        "link": ""
@@ -725,9 +672,9 @@
       {
        "from": "JED",
        "to": "AUH",
-       "date": "2027-01-21",
-       "price": 204,
-       "airline": "SV",
+       "date": "2027-01-01",
+       "price": 213,
+       "airline": "XY",
        "transfers": 0,
        "link": ""
       },
@@ -769,8 +716,8 @@
       {
        "from": "MRU",
        "to": "JED",
-       "date": "2026-12-18",
-       "price": 629,
+       "date": "2027-01-31",
+       "price": 620,
        "airline": "EK",
        "transfers": 1,
        "link": ""
@@ -778,9 +725,62 @@
       {
        "from": "JED",
        "to": "AUH",
-       "date": "2027-01-21",
-       "price": 204,
-       "airline": "SV",
+       "date": "2027-01-01",
+       "price": 213,
+       "airline": "XY",
+       "transfers": 0,
+       "link": ""
+      },
+      {
+       "from": "AUH",
+       "to": "MRU",
+       "date": "2027-01-18",
+       "price": 474,
+       "airline": "6E",
+       "transfers": 2,
+       "link": ""
+      },
+      {
+       "from": "MRU",
+       "to": "RUN",
+       "date": "2026-12-24",
+       "price": 277,
+       "airline": "MK",
+       "transfers": 0,
+       "link": ""
+      }
+     ]
+    },
+    {
+     "total": 4978,
+     "depart": "2027-08-01",
+     "month": "2027-08",
+     "kind": "indicatif",
+     "legs": [
+      {
+       "from": "RUN",
+       "to": "MRU",
+       "date": "2027-02-28",
+       "price": 226,
+       "airline": "MK",
+       "transfers": 0,
+       "link": ""
+      },
+      {
+       "from": "MRU",
+       "to": "JED",
+       "date": "2027-01-31",
+       "price": 620,
+       "airline": "EK",
+       "transfers": 1,
+       "link": ""
+      },
+      {
+       "from": "JED",
+       "to": "AUH",
+       "date": "2027-01-01",
+       "price": 213,
+       "airline": "XY",
        "transfers": 0,
        "link": ""
       },
@@ -810,7 +810,7 @@
    "label": "Maurice · Stopover DOH",
    "top": [
     {
-     "total": 3448,
+     "total": 3429,
      "depart": "2027-01-01",
      "month": "2027-01",
      "kind": "indicatif",
@@ -845,11 +845,11 @@
       {
        "from": "DOH",
        "to": "MRU",
-       "date": "2027-01-21",
-       "price": 278,
+       "date": "2027-01-18",
+       "price": 271,
        "airline": "6E",
        "transfers": 1,
-       "link": "https://www.aviasales.com/search/DOH2101MRU1?t=6E18004968001800606600001770DOHBLRMRU_1e98a4a4c3c9f1ea6bbf6f6749d99dae_25037&search_date=06122026&expected_price_uuid=01a24a13-1878-8030-2f5f-e774e28cb2c0&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH0%7CR0%7CTBC1&itinerary_key=yXJCvEcax7ykR4c43WeS6w&expected_price_source=share&expected_price_currency=eur&expected_price=278"
+       "link": "https://www.aviasales.com/search/DOH1801MRU1?t=6E18002376001800347400001770DOHBLRMRU_ed0e4361226e22b09f556ab097c0a1a4_24437&search_date=08122026&expected_price_uuid=01a25475-5d0f-8031-2ff8-f30c8cef37b6&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH0%7CR0%7CTBC1&itinerary_key=yXJCvEcax7ykR4c43WeS6w&expected_price_source=share&expected_price_currency=eur&expected_price=271"
       },
       {
        "from": "MRU",
@@ -863,7 +863,7 @@
      ]
     },
     {
-     "total": 3630,
+     "total": 3636,
      "depart": "2027-02-01",
      "month": "2027-02",
      "kind": "indicatif",
@@ -889,11 +889,11 @@
       {
        "from": "DOH",
        "to": "JED",
-       "date": "2027-02-26",
-       "price": 126,
+       "date": "2027-02-03",
+       "price": 128,
        "airline": "XY",
        "transfers": 0,
-       "link": "https://www.aviasales.com/search/DOH2602JED1?t=XY18036696001803679500000165DOHJED_fb9ee4d5ef5271247565c6c97c7ca51f_11304&search_date=01122026&expected_price_uuid=01a2319e-2f0f-8030-2ba4-ecc90407ce1f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VyMS6hHEfrR1N-w7OOJGkQ&expected_price_source=share&expected_price_currency=eur&expected_price=126"
+       "link": "https://www.aviasales.com/search/DOH0302JED1?t=XY18016824001801692300000165DOHJED_93624476cfb2024de4e445fb932f9f6d_11564&search_date=06122026&expected_price_uuid=01a248d4-6f3b-8030-a2f0-633978f5782a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=VyMS6hHEfrR1N-w7OOJGkQ&expected_price_source=share&expected_price_currency=eur&expected_price=128"
       },
       {
        "from": "JED",
@@ -916,7 +916,7 @@
      ]
     },
     {
-     "total": 4504,
+     "total": 3671,
      "depart": "2027-03-01",
      "month": "2027-03",
      "kind": "indicatif",
@@ -934,28 +934,28 @@
        "from": "MRU",
        "to": "JED",
        "date": "2027-03-19",
-       "price": 330,
+       "price": 331,
        "airline": "EK",
        "transfers": 1,
-       "link": "https://www.aviasales.com/search/MRU1903JED1?t=MK18054735001805509800000665MRUDXBJED_a053a82a304283fc2830e039edbd5c7c_29635&search_date=04122026&expected_price_uuid=01a2420e-2c24-8031-62a1-ff3a409e1505&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH0%7CR0%7CTBC1&itinerary_key=KEAoonVTho8Us3WiStAuRQ&expected_price_source=share&expected_price_currency=eur&expected_price=330"
+       "link": "https://www.aviasales.com/search/MRU1903JED1?t=MK18054735001805509800000665MRUDXBJED_a053a82a304283fc2830e039edbd5c7c_29920&search_date=07122026&expected_price_uuid=01a2502f-a49e-8030-2e20-4744e1f6b521&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH0%7CR0%7CTBC1&itinerary_key=KEAoonVTho8Us3WiStAuRQ&expected_price_source=share&expected_price_currency=eur&expected_price=331"
       },
       {
        "from": "JED",
        "to": "DOH",
-       "date": "2027-03-04",
-       "price": 146,
-       "airline": "SV",
-       "transfers": 0,
-       "link": "https://www.aviasales.com/search/JED0403DOH1?t=SV18041625001804170900000140JEDDOH_deb4a5fda5872a045c2efc6f3f04762c_13034&search_date=01122026&expected_price_uuid=01a23058-2fca-8031-6349-e297125631a3&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cv8kkwd-9Q9J4uGtKeeDkA&expected_price_source=share&expected_price_currency=eur&expected_price=146"
+       "date": "2027-03-03",
+       "price": 155,
+       "airline": "EY",
+       "transfers": 1,
+       "link": "https://www.aviasales.com/search/JED0303DOH1?t=EY18040875001804107000000325JEDAUHDOH_3ab1b71eddad3d57bba706ac1885956f_13986&search_date=07122026&expected_price_uuid=01a250a5-b126-8030-e564-bfe894d86a32&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9y40UfA77w9Kxf2o9oYZKg&expected_price_source=share&expected_price_currency=eur&expected_price=155"
       },
       {
        "from": "DOH",
        "to": "MRU",
-       "date": "2027-02-06",
-       "price": 659,
-       "airline": "6E",
-       "transfers": 1,
-       "link": ""
+       "date": "2027-03-01",
+       "price": 346,
+       "airline": "IX",
+       "transfers": 2,
+       "link": "https://www.aviasales.com/search/DOH0103MRU1?t=AI18039396001804143300003335DOHCOKBOMMRU_1bf3e824c7b14afca507de25b08a429c_31272&search_date=08122026&expected_price_uuid=01a2541d-d43d-8030-63c2-590222807e2c&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=SMUXxX8KWnk9osef2EDwlA&expected_price_source=share&expected_price_currency=eur&expected_price=346"
       },
       {
        "from": "MRU",
@@ -969,7 +969,7 @@
      ]
     },
     {
-     "total": 4598,
+     "total": 3781,
      "depart": "2027-04-01",
      "month": "2027-04",
      "kind": "indicatif",
@@ -986,11 +986,11 @@
       {
        "from": "MRU",
        "to": "JED",
-       "date": "2026-12-18",
-       "price": 629,
+       "date": "2027-04-02",
+       "price": 332,
        "airline": "EK",
        "transfers": 1,
-       "link": ""
+       "link": "https://www.aviasales.com/search/MRU0204JED1?t=MK18067026001806741900000715MRUDXBJED_8591efd8faa86f9ad72b5dd580dab4db_29936&search_date=08122026&expected_price_uuid=01a254ac-a0d7-8030-2859-0e921f414abf&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH0%7CR0%7CTBC1&itinerary_key=uYJcpKFoQywwvje9djHLfw&expected_price_source=share&expected_price_currency=eur&expected_price=332"
       },
       {
        "from": "JED",
@@ -1022,7 +1022,7 @@
      ]
     },
     {
-     "total": 5368,
+     "total": 5343,
      "depart": "2027-09-01",
      "month": "2027-09",
      "kind": "indicatif",
@@ -1039,8 +1039,8 @@
       {
        "from": "MRU",
        "to": "JED",
-       "date": "2026-12-18",
-       "price": 629,
+       "date": "2027-01-31",
+       "price": 620,
        "airline": "EK",
        "transfers": 1,
        "link": ""
@@ -1075,7 +1075,7 @@
      ]
     },
     {
-     "total": 5660,
+     "total": 5635,
      "depart": "2027-05-01",
      "month": "2027-05",
      "kind": "indicatif",
@@ -1092,8 +1092,8 @@
       {
        "from": "MRU",
        "to": "JED",
-       "date": "2026-12-18",
-       "price": 629,
+       "date": "2027-01-31",
+       "price": 620,
        "airline": "EK",
        "transfers": 1,
        "link": ""
@@ -1128,7 +1128,7 @@
      ]
     },
     {
-     "total": 5660,
+     "total": 5635,
      "depart": "2027-06-01",
      "month": "2027-06",
      "kind": "indicatif",
@@ -1145,8 +1145,8 @@
       {
        "from": "MRU",
        "to": "JED",
-       "date": "2026-12-18",
-       "price": 629,
+       "date": "2027-01-31",
+       "price": 620,
        "airline": "EK",
        "transfers": 1,
        "link": ""
@@ -1181,7 +1181,7 @@
      ]
     },
     {
-     "total": 5660,
+     "total": 5635,
      "depart": "2027-07-01",
      "month": "2027-07",
      "kind": "indicatif",
@@ -1198,8 +1198,8 @@
       {
        "from": "MRU",
        "to": "JED",
-       "date": "2026-12-18",
-       "price": 629,
+       "date": "2027-01-31",
+       "price": 620,
        "airline": "EK",
        "transfers": 1,
        "link": ""
@@ -1239,7 +1239,7 @@
    "label": "Maurice · Stopover DXB",
    "top": [
     {
-     "total": 3333,
+     "total": 3344,
      "depart": "2027-02-01",
      "month": "2027-02",
      "kind": "indicatif",
@@ -1265,11 +1265,11 @@
       {
        "from": "DXB",
        "to": "JED",
-       "date": "2027-02-03",
-       "price": 117,
+       "date": "2027-02-01",
+       "price": 121,
        "airline": "XY",
        "transfers": 0,
-       "link": "https://www.aviasales.com/search/DXB0302JED1?t=XY18016830001801692300000215DXBJED_c731fcffa2d8c4304f43d2b1bd16a43d_10489&search_date=06122026&expected_price_uuid=01a24bf3-4e4c-8030-6175-9fd06d0e5113&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=S2K-eqKSdpJ4OD_wzfl70w&expected_price_source=share&expected_price_currency=eur&expected_price=117"
+       "link": "https://www.aviasales.com/search/DXB0102JED1?t=XY18014844001801493700000215DXBJED_70c433e34b0041e3dd7cae96c7dc529e_10994&search_date=07122026&expected_price_uuid=01a252b5-0e13-8031-642a-fe26a3d488ba&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=wTt-6mrR-DmGrBpjF_cHcQ&expected_price_source=share&expected_price_currency=eur&expected_price=121"
       },
       {
        "from": "JED",
@@ -1292,7 +1292,7 @@
      ]
     },
     {
-     "total": 3482,
+     "total": 3468,
      "depart": "2027-01-01",
      "month": "2027-01",
      "kind": "indicatif",
@@ -1308,30 +1308,30 @@
       },
       {
        "from": "MRU",
-       "to": "DXB",
-       "date": "2027-01-27",
-       "price": 284,
-       "airline": "6E",
-       "transfers": 1,
-       "link": "https://www.aviasales.com/search/MRU2701DXB1?t=6E18010422001801128000001430MRUBLRDXB_a852428e3068c57662d1b2b8df9c397e_25617&search_date=05122026&expected_price_uuid=01a246b6-6d1a-8031-62b0-31766a90331b&static_fare_key=TY%7CP0%7CH1%7CL1_1_30%7CCH0%7CR0%7CTBC1&itinerary_key=WWhVFYMziBAV6TELx0WQtA&expected_price_source=share&expected_price_currency=eur&expected_price=284"
-      },
-      {
-       "from": "DXB",
        "to": "JED",
-       "date": "2027-01-24",
-       "price": 121,
-       "airline": "XY",
-       "transfers": 0,
-       "link": "https://www.aviasales.com/search/DXB2401JED1?t=XY18007932001800802500000215DXBJED_73ed8fb9db5d4136c8ac66c9ce4eec8e_10898&search_date=05122026&expected_price_uuid=01a244b4-57ca-8030-2b31-c154e7a95b87&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wTt-6mrR-DmGrBpjF_cHcQ&expected_price_source=share&expected_price_currency=eur&expected_price=121"
+       "date": "2027-01-22",
+       "price": 334,
+       "airline": "EK",
+       "transfers": 1,
+       "link": "https://www.aviasales.com/search/MRU2201JED1?t=MK18006351001800671400000665MRUDXBJED_3a33c741238be1d702f9503a14294d9c_30068&search_date=01122026&expected_price_uuid=01a231e6-e577-8031-28e2-9dcf9fbe1265&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH1%7CR1%7CTBC1&itinerary_key=KEAoonVTho8Us3WiStAuRQ&expected_price_source=share&expected_price_currency=eur&expected_price=334"
       },
       {
        "from": "JED",
+       "to": "DXB",
+       "date": "2027-01-26",
+       "price": 112,
+       "airline": "XY",
+       "transfers": 0,
+       "link": "https://www.aviasales.com/search/JED2601DXB1?t=XY18009477001800962100000180JEDDXB_12307b3af3d978374494dc27dd825d22_10154&search_date=08122026&expected_price_uuid=01a2541a-e820-8030-6130-534cb6c7b5be&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fd8EVupiIWQafXVqxgpBCA&expected_price_source=share&expected_price_currency=eur&expected_price=112"
+      },
+      {
+       "from": "DXB",
        "to": "MRU",
-       "date": "2027-01-12",
-       "price": 343,
-       "airline": "6E",
-       "transfers": 1,
-       "link": "https://www.aviasales.com/search/JED1201MRU1?t=6E17997270001799829000001640JEDBLRMRU_0c8f633414a9b0838133f4a66285cba5_30637&search_date=01122026&expected_price_uuid=01a23061-6e7c-8030-281e-dcf76d02534c&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH0%7CR0%7CTBC1&itinerary_key=cJsixn9GsgbibFW4QmmKqQ&expected_price_source=share&expected_price_currency=eur&expected_price=343"
+       "date": "2027-01-23",
+       "price": 297,
+       "airline": "IX",
+       "transfers": 2,
+       "link": "https://www.aviasales.com/search/DXB2301MRU1?t=AI18007059001800773700001130DXBCOKBOMMRU_28dd8f67bfaed9ed0ccb0df5f8f3cbe7_26807&search_date=08122026&expected_price_uuid=01a254a9-326a-8030-e9d6-8087b6f30484&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH1%7CR0%7CTBC1&itinerary_key=BdZXVUxNhiS3esq7Iaq9FQ&expected_price_source=share&expected_price_currency=eur&expected_price=297"
       },
       {
        "from": "MRU",
@@ -1363,10 +1363,10 @@
        "from": "MRU",
        "to": "JED",
        "date": "2027-03-19",
-       "price": 330,
+       "price": 331,
        "airline": "EK",
        "transfers": 1,
-       "link": "https://www.aviasales.com/search/MRU1903JED1?t=MK18054735001805509800000665MRUDXBJED_a053a82a304283fc2830e039edbd5c7c_29635&search_date=04122026&expected_price_uuid=01a2420e-2c24-8031-62a1-ff3a409e1505&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH0%7CR0%7CTBC1&itinerary_key=KEAoonVTho8Us3WiStAuRQ&expected_price_source=share&expected_price_currency=eur&expected_price=330"
+       "link": "https://www.aviasales.com/search/MRU1903JED1?t=MK18054735001805509800000665MRUDXBJED_a053a82a304283fc2830e039edbd5c7c_29920&search_date=07122026&expected_price_uuid=01a2502f-a49e-8030-2e20-4744e1f6b521&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH0%7CR0%7CTBC1&itinerary_key=KEAoonVTho8Us3WiStAuRQ&expected_price_source=share&expected_price_currency=eur&expected_price=331"
       },
       {
        "from": "JED",
@@ -1381,10 +1381,10 @@
        "from": "DXB",
        "to": "MRU",
        "date": "2027-03-13",
-       "price": 320,
+       "price": 319,
        "airline": "IX",
        "transfers": 2,
-       "link": "https://www.aviasales.com/search/DXB1303MRU1?t=AI18049794001805093700001905DXBHYDBOMMRU_610789c167f3762a5497802519f77c22_28756&search_date=07122026&expected_price_uuid=01a24f3b-8625-8031-2dfb-41789bcaee7c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8rZtqp8SSOGLvgAMLn8fWg&expected_price_source=share&expected_price_currency=eur&expected_price=320"
+       "link": "https://www.aviasales.com/search/DXB1303MRU1?t=AI18049794001805093700001905DXBHYDBOMMRU_610789c167f3762a5497802519f77c22_28756&search_date=07122026&expected_price_uuid=01a24f3b-8625-8031-2dfb-41789bcaee7c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8rZtqp8SSOGLvgAMLn8fWg&expected_price_source=share&expected_price_currency=eur&expected_price=319"
       },
       {
        "from": "MRU",
@@ -1398,7 +1398,7 @@
      ]
     },
     {
-     "total": 4328,
+     "total": 3553,
      "depart": "2027-04-01",
      "month": "2027-04",
      "kind": "indicatif",
@@ -1414,30 +1414,30 @@
       },
       {
        "from": "MRU",
-       "to": "DXB",
-       "date": "2027-04-20",
-       "price": 328,
-       "airline": "AI",
-       "transfers": 1,
-       "link": "https://www.aviasales.com/search/MRU2004DXB1?t=AI18082116001808301600001500MRUBOMDXB_5a28df1541c4ff79b4ffe1c79f6f7870_29412&search_date=06122026&expected_price_uuid=01a24b21-4b33-8031-2f56-361c0fd2a910&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH1%7CR1%7CTBC1&itinerary_key=kM49zTKZIaI-2CF2W41wVQ&expected_price_source=share&expected_price_currency=eur&expected_price=328"
-      },
-      {
-       "from": "DXB",
        "to": "JED",
-       "date": "2027-04-28",
-       "price": 90,
-       "airline": "J9",
+       "date": "2027-04-02",
+       "price": 332,
+       "airline": "EK",
        "transfers": 1,
-       "link": "https://www.aviasales.com/search/DXB2804JED1?t=J918089097001808944800000645DXBKWIJED_614e3bd1178294f2c4da83b6bd9b862b_8059&search_date=02122026&expected_price_uuid=01a2375d-8144-8040-2fa7-0d27624e5037&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CQYKUNC9hzKRLxiGD_1cmg&expected_price_source=share&expected_price_currency=eur&expected_price=90"
+       "link": "https://www.aviasales.com/search/MRU0204JED1?t=MK18067026001806741900000715MRUDXBJED_8591efd8faa86f9ad72b5dd580dab4db_29936&search_date=08122026&expected_price_uuid=01a254ac-a0d7-8030-2859-0e921f414abf&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH0%7CR0%7CTBC1&itinerary_key=uYJcpKFoQywwvje9djHLfw&expected_price_source=share&expected_price_currency=eur&expected_price=332"
       },
       {
        "from": "JED",
-       "to": "MRU",
-       "date": "2027-03-25",
-       "price": 653,
-       "airline": "AI",
+       "to": "DXB",
+       "date": "2027-04-09",
+       "price": 95,
+       "airline": "J9",
        "transfers": 1,
-       "link": ""
+       "link": "https://www.aviasales.com/search/JED0904DXB1?t=J918073059001807351500000700JEDKWIDXB_47fb1957639b5ca57f5beba90ed70c49_8532&search_date=06122026&expected_price_uuid=01a24c09-6411-8030-ee44-25f1eecda61f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qjz9DtAErxxhtUIbLzltiQ&expected_price_source=share&expected_price_currency=eur&expected_price=95"
+      },
+      {
+       "from": "DXB",
+       "to": "MRU",
+       "date": "2027-04-02",
+       "price": 362,
+       "airline": "AZ",
+       "transfers": 1,
+       "link": "https://www.aviasales.com/search/DXB0204MRU1?t=AZ18066306001806747600001950DXBFCOMRU_1459ce883155501f1fd92ff7024cf88e_32694&search_date=05122026&expected_price_uuid=01a24573-843a-8030-6770-edfda5da6ccc&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=NPGWSG1L_8f_luhsrO7F6g&expected_price_source=share&expected_price_currency=eur&expected_price=362"
       },
       {
        "from": "MRU",
@@ -1451,7 +1451,7 @@
      ]
     },
     {
-     "total": 4438,
+     "total": 4430,
      "depart": "2027-10-01",
      "month": "2027-10",
      "kind": "indicatif",
@@ -1467,30 +1467,30 @@
       },
       {
        "from": "MRU",
-       "to": "DXB",
-       "date": "2027-10-28",
-       "price": 336,
-       "airline": "AI",
-       "transfers": 1,
-       "link": "https://www.aviasales.com/search/MRU2810DXB1?t=AI18247140001824760500000775MRUBOMDXB_0da7de6c18cdfaa253978d3f14d616b9_30032&search_date=01122026&expected_price_uuid=01a22f7d-58dc-8030-6701-18cf76e70dc0&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=dci5YTzt9xdYAVrFdtP-RA&expected_price_source=share&expected_price_currency=eur&expected_price=336"
-      },
-      {
-       "from": "DXB",
        "to": "JED",
-       "date": "2027-10-20",
-       "price": 122,
-       "airline": "SV",
-       "transfers": 0,
-       "link": "https://www.aviasales.com/search/DXB2010JED1?t=SV18240120001824018900000175DXBJED_54b634fd782a660133fc1f72d07b9c95_10929&search_date=03122026&expected_price_uuid=01a23d7c-d560-8030-aa65-b30045350852&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5CW26nbM_WWUAjMfJ2Yvjw&expected_price_source=share&expected_price_currency=eur&expected_price=122"
+       "date": "2027-01-31",
+       "price": 620,
+       "airline": "EK",
+       "transfers": 1,
+       "link": ""
       },
       {
        "from": "JED",
+       "to": "DXB",
+       "date": "2027-10-31",
+       "price": 122,
+       "airline": "SV",
+       "transfers": 0,
+       "link": "https://www.aviasales.com/search/JED3110DXB1?t=SV18249432001824957300000175JEDDXB_56359aae79e1042fbb4f173d0cbb53ea_10969&search_date=03122026&expected_price_uuid=01a23c10-6e53-8031-2e90-b8d4aa5152b5&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=392XQmZlV_fQrxu1YMyOXA&expected_price_source=share&expected_price_currency=eur&expected_price=122"
+      },
+      {
+       "from": "DXB",
        "to": "MRU",
-       "date": "2027-03-25",
-       "price": 653,
-       "airline": "AI",
+       "date": "2027-10-01",
+       "price": 366,
+       "airline": "SV",
        "transfers": 1,
-       "link": ""
+       "link": "https://www.aviasales.com/search/DXB0110MRU1?t=SV18223635001822404900000690DXBJEDMRU_5f7f8b91755395196ecb0458ceda8118_32915&search_date=02122026&expected_price_uuid=01a23778-b166-8031-61af-5554805592a6&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=N6aIxPdR5o4ie4ydiL-6bg&expected_price_source=share&expected_price_currency=eur&expected_price=366"
       },
       {
        "from": "MRU",
@@ -1504,7 +1504,7 @@
      ]
     },
     {
-     "total": 4576,
+     "total": 4554,
      "depart": "2027-06-01",
      "month": "2027-06",
      "kind": "indicatif",
@@ -1521,8 +1521,8 @@
       {
        "from": "MRU",
        "to": "JED",
-       "date": "2026-12-18",
-       "price": 629,
+       "date": "2027-01-31",
+       "price": 620,
        "airline": "EK",
        "transfers": 1,
        "link": ""
@@ -1540,10 +1540,10 @@
        "from": "DXB",
        "to": "MRU",
        "date": "2027-06-01",
-       "price": 442,
-       "airline": "AI",
-       "transfers": 3,
-       "link": "https://www.aviasales.com/search/DXB0106MRU1?t=AI18118089001811919300001840DXBDELMAABOMMRU_767e239ae4cc552ef386ab998ff2d156_39544&search_date=01122026&expected_price_uuid=01a2301e-8e04-8031-6186-635fc2459e32&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH1%7CR1%7CTBC1&itinerary_key=qt0iFAM--RPuCbOTaznSCg&expected_price_source=share&expected_price_currency=eur&expected_price=442"
+       "price": 443,
+       "airline": "G9",
+       "transfers": 2,
+       "link": "https://www.aviasales.com/search/SHJ0106MRU1?t=KQ18118926001812042900002505SHJBOMNBOMRU_7194aea9d8a658c7dc366d52913a5b45_40073&search_date=07122026&expected_price_uuid=01a25183-4664-8031-63af-aadd02f57d47&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5IrRKb7JI0rlCj_g6v3RMg&expected_price_source=share&expected_price_currency=eur&expected_price=443"
       },
       {
        "from": "MRU",
@@ -1557,9 +1557,9 @@
      ]
     },
     {
-     "total": 4579,
-     "depart": "2027-08-01",
-     "month": "2027-08",
+     "total": 4570,
+     "depart": "2027-05-01",
+     "month": "2027-05",
      "kind": "indicatif",
      "legs": [
       {
@@ -1573,30 +1573,30 @@
       },
       {
        "from": "MRU",
-       "to": "DXB",
-       "date": "2027-08-28",
-       "price": 338,
-       "airline": "AI",
-       "transfers": 1,
-       "link": "https://www.aviasales.com/search/MRU2808DXB1?t=AI18194436001819490100000775MRUBOMDXB_f88c1db9842f8944e27e2d78b475c0fc_30268&search_date=30112026&expected_price_uuid=01a22c22-bb31-8031-6c04-cfaed3d79992&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=dci5YTzt9xdYAVrFdtP-RA&expected_price_source=share&expected_price_currency=eur&expected_price=338"
-      },
-      {
-       "from": "DXB",
        "to": "JED",
-       "date": "2027-04-13",
-       "price": 171,
-       "airline": "J9",
+       "date": "2027-01-31",
+       "price": 620,
+       "airline": "EK",
        "transfers": 1,
        "link": ""
       },
       {
        "from": "JED",
+       "to": "DXB",
+       "date": "2027-05-09",
+       "price": 121,
+       "airline": "SV",
+       "transfers": 0,
+       "link": "https://www.aviasales.com/search/JED0905DXB1?t=SV18098232001809837300000175JEDDXB_9cd3b0d3d926296f159b7d3150b82170_10831&search_date=06122026&expected_price_uuid=01a24c65-a6b0-8030-6b66-aca0c07c52db&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=392XQmZlV_fQrxu1YMyOXA&expected_price_source=share&expected_price_currency=eur&expected_price=121"
+      },
+      {
+       "from": "DXB",
        "to": "MRU",
-       "date": "2027-03-25",
-       "price": 653,
-       "airline": "AI",
-       "transfers": 1,
-       "link": ""
+       "date": "2027-05-01",
+       "price": 418,
+       "airline": "G9",
+       "transfers": 2,
+       "link": "https://www.aviasales.com/search/SHJ0105MRU1?t=AI18092079001809327300001990SHJMAABOMMRU_165bbb967e80fa317b2adb253d30df52_37600&search_date=01122026&expected_price_uuid=01a2329f-25d9-8030-ee78-71e5a82d2124&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Vbqf6vdT0jHFabFpMEA3Cg&expected_price_source=share&expected_price_currency=eur&expected_price=418"
       },
       {
        "from": "MRU",
@@ -1667,60 +1667,60 @@
  },
  "months": {
   "via_MRU_direct": {
-   "2027-01": 3286,
-   "2027-02": 4067,
-   "2027-03": 3517,
-   "2027-04": 4909,
-   "2027-05": 4909,
-   "2027-06": 4909,
-   "2027-07": 4909,
-   "2027-08": 4909,
-   "2027-09": 4909,
-   "2027-10": 4909,
-   "2027-11": 4909,
-   "2027-12": 4909
+   "2027-01": 3325,
+   "2027-02": 4042,
+   "2027-03": 3520,
+   "2027-04": 4092,
+   "2027-05": 4884,
+   "2027-06": 4884,
+   "2027-07": 4884,
+   "2027-08": 4884,
+   "2027-09": 4884,
+   "2027-10": 4884,
+   "2027-11": 4884,
+   "2027-12": 4884
   },
   "via_MRU_stop_AUH": {
-   "2027-01": 3286,
-   "2027-02": 3369,
+   "2027-01": 3275,
+   "2027-02": 3333,
    "2027-03": 3668,
-   "2027-04": 4232,
+   "2027-04": 4186,
    "2027-05": 4978,
-   "2027-06": 4661,
+   "2027-06": 4636,
    "2027-07": 4978,
    "2027-08": 4978,
-   "2027-09": 4876,
+   "2027-09": 4978,
    "2027-10": 4978,
-   "2027-11": 5000,
+   "2027-11": 4983,
    "2027-12": 4978
   },
   "via_MRU_stop_DOH": {
-   "2027-01": 3448,
-   "2027-02": 3630,
-   "2027-03": 4504,
-   "2027-04": 4598,
-   "2027-05": 5660,
-   "2027-06": 5660,
-   "2027-07": 5660,
-   "2027-08": 5660,
-   "2027-09": 5368,
-   "2027-10": 5660,
-   "2027-11": 5660,
-   "2027-12": 5660
+   "2027-01": 3429,
+   "2027-02": 3636,
+   "2027-03": 3671,
+   "2027-04": 3781,
+   "2027-05": 5635,
+   "2027-06": 5635,
+   "2027-07": 5635,
+   "2027-08": 5635,
+   "2027-09": 5343,
+   "2027-10": 5635,
+   "2027-11": 5635,
+   "2027-12": 5635
   },
   "via_MRU_stop_DXB": {
-   "2027-01": 3482,
-   "2027-02": 3333,
+   "2027-01": 3468,
+   "2027-02": 3344,
    "2027-03": 3487,
-   "2027-04": 4328,
-   "2027-05": 4595,
-   "2027-06": 4576,
+   "2027-04": 3553,
+   "2027-05": 4570,
+   "2027-06": 4554,
    "2027-07": 4614,
-   "2027-08": 4579,
-   "2027-09": 4815,
-   "2027-10": 4438,
+   "2027-08": 4604,
+   "2027-09": 4782,
+   "2027-10": 4430,
    "2027-11": 4587,
-   "2027-12": 5907
+   "2027-12": 5882
   }
  }
 }
